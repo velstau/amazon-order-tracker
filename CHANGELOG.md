@@ -1,6 +1,6 @@
 # Amazon Order Tracker 更新履歴
 
-vel.works の紹介ページ（https://vel.works/chrome_ext/amazon_order_tracker/）の「更新履歴」と同じ内容。版を上げたら両方を直す。
+vel-forge.dev の紹介ページ（https://vel-forge.dev/chrome_ext/amazon_order_tracker/）の「更新履歴」と同じ内容。版を上げたら両方を直す。
 
 ## 0.2.1（2026-10-08）
 
@@ -12,7 +12,7 @@ vel.works の紹介ページ（https://vel.works/chrome_ext/amazon_order_tracker
 
 ## 0.2.0（2026-10-06）
 
-- vel.works での配布を始めた
+- vel-forge.dev での配布を始めた
 - 拡張機能の ID を固定した。更新するときに別のフォルダへ展開しても、読み込んだ注文データが引き継がれる
   - 0.1.0 から移る場合だけ、ID が変わるので「全期間を同期」をやり直す必要がある
 - アイコンを付けた

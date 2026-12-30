@@ -13,7 +13,7 @@ Amazon とは関係のない、個人が作った非公式のツールです。
 
 Chrome ウェブストアには出していません。紹介ページから zip をダウンロードし、デベロッパー モードの「パッケージ化されていない拡張機能を読み込む」で導入します。手順・注意事項・更新履歴は紹介ページにあります。
 
-**https://vel.works/chrome_ext/amazon_order_tracker/**
+**https://vel-forge.dev/chrome_ext/amazon_order_tracker/**
 
 このリポジトリをそのまま読み込んでも動きます（リポジトリ直下が拡張のフォルダです）。
 

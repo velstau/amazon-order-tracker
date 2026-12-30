@@ -3,13 +3,13 @@
 
 使い方（リポジトリ直下で）:
     python3 scripts/release.py            # dist/amazon_order_tracker-<版>.zip を作る
-    python3 scripts/release.py --publish  # さらに vel.works の紹介ページのフォルダへ置く
+    python3 scripts/release.py --publish  # さらに vel-forge.dev の紹介ページのフォルダへ置く
 
 リポジトリ直下がそのまま拡張のフォルダ。zip の中身は「amazon_order_tracker/」フォルダ 1 つで、
 利用者は展開したそのフォルダを chrome://extensions の「パッケージ化されていない拡張機能を読み込む」で選ぶ。
 LICENSE は同梱する（MIT の条件）。テスト・文書・スクリプト・実データは入れない。
 
---publish の置き場所は環境変数 VELWORKS（既定は開発サーバーの vel.works）。
+--publish の置き場所は環境変数 VELWORKS（既定は開発サーバーの vel-forge.dev）。
 古い版の zip は消す（過去の版は git のタグから作り直せる）。
 """
 import json
@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent  # リポジトリ直下 = 拡張�
 NAME = 'amazon_order_tracker'  # zip の中のフォルダ名・紹介ページの URL（clone したフォルダ名には依存しない）
 EXCLUDE_DIRS = {'tests', 'test', 'docs', 'samples', 'scripts', 'dist', '__pycache__', 'node_modules'}
 EXCLUDE_SUFFIXES = {'.md', '.pem', '.py'}
-VELWORKS = Path(os.environ.get('VELWORKS', '/var/docker/docker-shared/dev-server-php8/vel.works'))
+VELWORKS = Path(os.environ.get('VELWORKS', '/var/docker/docker-shared/dev-server-php8/vel-forge.dev'))
 
 
 def fail(msg):
@@ -73,7 +73,7 @@ def main():
         dest = dest_dir / out.name
         dest.write_bytes(out.read_bytes())
         print(f'→ {dest}')
-        print('次に: catalog.json の version と紹介ページ（ダウンロード・更新履歴）を直し、vel.works をビルドして chrome_ext と top を反映する')
+        print('次に: catalog.json の version と紹介ページ（ダウンロード・更新履歴）を直し、vel-forge.dev をビルドして chrome_ext と top を反映する')
 
 
 if __name__ == '__main__':
